@@ -1,6 +1,6 @@
 # Timofei Iuzhakov
 
-[Research website](https://ppadfoot.github.io/) · [Bibliography](https://ppadfoot.github.io/papers.bib)
+[Research website](https://ppadfoot.github.io/) · [Citations](https://ppadfoot.github.io/citations.html) · [Bibliography](https://ppadfoot.github.io/papers.bib)
 
 ## Fractal geometry
 
