@@ -1,0 +1,27 @@
+*{box-sizing:border-box}html{scroll-padding-top:1.5rem}
+body{margin:auto;max-width:76rem;padding:0 clamp(1.2rem,4vw,3rem);background:#fbfaf6;color:#172e32;font:1.13rem/1.53 Georgia,serif}
+a{color:#106052;overflow-wrap:anywhere;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover,a:focus-visible{color:#983f1c}
+header,footer,.bar,nav{display:flex;flex-wrap:wrap;gap:.72rem 1.25rem;align-items:center;font:550 .9rem/1.4 system-ui,sans-serif}
+header,footer{padding:1.35rem 0}header{border-bottom:1px solid}footer{border-top:1px solid #aec5bc}
+header a:first-child,footer a:first-child{margin-right:auto}
+header a,h3 a{text-decoration:none}header a:hover,h3 a:hover{text-decoration:underline}
+h1,h2,h3{font-weight:400;line-height:1.05;letter-spacing:-.032em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.85rem,6.6vw,5.25rem)}
+h2{font:400 2.45rem/1.05 Georgia,serif}
+h3{font-size:clamp(1.65rem,2.4vw,2.05rem);line-height:1.11;margin:.8rem 0}
+h3 a{color:inherit}.meta,figcaption,.doi{color:#305d54;font:550 .79rem/1.5 system-ui,sans-serif}
+.meta{text-transform:uppercase;letter-spacing:.08em;margin:0 0 1rem}
+.hero{display:grid;grid-template-columns:2.5fr 1fr;gap:3rem;padding:clamp(2rem,5vw,4.4rem) 0;align-items:center}
+.hero div>p:last-child{font-size:clamp(1.24rem,1.9vw,1.47rem);max-width:41rem;line-height:1.4;margin:1.2rem 0 0}
+figure{margin:0;text-align:center}img{display:block;width:100%;height:100%;object-fit:contain}
+figure img{height:12rem}figcaption{margin-top:.7rem;font-weight:450}
+.bar{justify-content:space-between;border-bottom:1px solid;padding-bottom:1rem}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(2rem,5vw,4rem)}
+article{display:flex;flex-direction:column;padding:2rem 0;border-bottom:1px solid #aec5bc}
+.art{background:#edf3ee;height:12.75rem;padding:1rem;margin-bottom:1.25rem}
+.entry{display:flex;flex:1;flex-direction:column}.entry p{margin:0 0 1.1rem}.entry .meta{margin:0}
+.entry .doi{margin:.85rem 0 0;font-weight:450}.doi a{color:#435956}nav{margin-top:auto}
+#citations{padding:2.2rem 0;max-width:48rem}
+@media(max-width:720px){.list{grid-template-columns:1fr}.hero{display:block}.hero figure{display:none}header,footer,nav,.bar{font-size:.83rem;gap:.6rem 1rem}h2{font-size:1.85rem}.art{height:10rem}article{padding:1.5rem 0}}
+@media print{header,footer,figure,.art,.bar a{display:none}article{break-inside:avoid}body{font-size:11pt}.hero{display:block;padding:1rem 0}h1{font-size:28pt}h3{font-size:17pt}}
