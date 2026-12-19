@@ -11,4 +11,4 @@
 
 ## Number theory
 
-- [Integer quotients of ternary Cantor numbers: linear growth and oscillation in Lagarias's Problem 1.10](https://ppadfoot.github.io/lagarias-ternary-quotients/) · [PDF](https://ppadfoot.github.io/lagarias-ternary-quotients/ternary-cantor-quotients-v4.pdf) · [GitHub](https://github.com/ppadfoot/ternary-cantor-quotients/tree/main/v4) · [BibTeX](https://ppadfoot.github.io/lagarias-ternary-quotients/CITATION.bib)
+- [Integer quotients of ternary Cantor numbers: linear growth and oscillation in Lagarias's Problem 1.10](https://ppadfoot.github.io/lagarias-ternary-quotients/) · [PDF](https://ppadfoot.github.io/lagarias-ternary-quotients/ternary-cantor-quotients-v4.pdf) · [DOI 10.5281/zenodo.25409432](https://doi.org/10.5281/zenodo.25409432) · [GitHub](https://github.com/ppadfoot/lagarias-ternary-quotients) · [BibTeX](https://ppadfoot.github.io/lagarias-ternary-quotients/CITATION.bib)
