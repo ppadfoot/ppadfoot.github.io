@@ -25,3 +25,5 @@ article{display:flex;flex-direction:column;padding:2rem 0;border-bottom:1px soli
 #citations{padding:2.2rem 0;max-width:48rem}
 @media(max-width:720px){.list{grid-template-columns:1fr}.hero{display:block}.hero figure{display:none}header,footer,nav,.bar{font-size:.83rem;gap:.6rem 1rem}h2{font-size:1.85rem}.art{height:10rem}article{padding:1.5rem 0}}
 @media print{header,footer,figure,.art,.bar a{display:none}article{break-inside:avoid}body{font-size:11pt}.hero{display:block;padding:1rem 0}h1{font-size:28pt}h3{font-size:17pt}}
+
+@media(min-width:721px){article.number-theory{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}article.number-theory .art{margin:0}}
