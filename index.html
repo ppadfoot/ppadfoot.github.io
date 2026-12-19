@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timofei Iuzhakov · Fractal geometry and number theory</title>
-<meta name="description" content="Research by Timofei Iuzhakov on ternary Cantor quotients, Lagarias’s Problem 1.10, Weierstrass and Takagi graphs, and the dimensions of complex curves.">
+<meta name="description" content="Research by Timofei Iuzhakov on digit deletion, transversality, ternary Cantor quotients, Lagarias’s Problem 1.10, Weierstrass and Takagi graphs, and the dimensions of complex curves.">
 <meta name="author" content="Timofei Iuzhakov">
 <link rel="canonical" href="https://ppadfoot.github.io/">
 <link rel="stylesheet" href="site.css">
@@ -55,6 +55,9 @@
         },
         {
           "@id": "https://doi.org/10.5281/zenodo.25409432"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.25409979"
         }
       ]
     },
@@ -62,7 +65,7 @@
       "@type": "ItemList",
       "@id": "https://ppadfoot.github.io/#papers",
       "name": "Mathematics preprints",
-      "numberOfItems": 5,
+      "numberOfItems": 6,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -182,6 +185,45 @@
             },
             "identifier": "10.5281/zenodo.25409432"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "ScholarlyArticle",
+            "@id": "https://doi.org/10.5281/zenodo.25409979",
+            "name": "Transversality for digit deletion on the pq-adic integers: counterexamples and a positive entropy theorem",
+            "headline": "Transversality for digit deletion on the pq-adic integers: counterexamples and a positive entropy theorem",
+            "url": "https://ppadfoot.github.io/digit-deletion-transversality/",
+            "author": {
+              "@id": "https://ppadfoot.github.io/#author"
+            },
+            "datePublished": "2026-12-19",
+            "version": "1.0.0",
+            "inLanguage": "en",
+            "description": "Timofei Iuzhakov answers Glasscock–Moreira–Richter Question 5.9 on pq-adic digit deletion with counterexamples and a positive entropy theorem.",
+            "keywords": [
+              "digit deletion",
+              "pq-adic integers",
+              "Glasscock Moreira Richter Question 5.9",
+              "Furstenberg transversality",
+              "Hausdorff dimension",
+              "sumsets",
+              "positive entropy",
+              "fractal geometry",
+              "symbolic dynamics",
+              "ergodic theory",
+              "p-adic numbers"
+            ],
+            "isAccessibleForFree": true,
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "encoding": {
+              "@type": "MediaObject",
+              "contentUrl": "https://ppadfoot.github.io/digit-deletion-transversality/digit-deletion-transversality.pdf",
+              "encodingFormat": "application/pdf"
+            },
+            "identifier": "10.5281/zenodo.25409979"
+          }
         }
       ]
     }
@@ -195,7 +237,7 @@
 <section class="hero" id="author"><div>
 <p class="meta">Fractal geometry &nbsp; / &nbsp; Number theory</p>
 <h1>Timofei Iuzhakov</h1>
-<p>I study the Hausdorff dimension of graphs and curves defined by infinite series, and arithmetic questions about restricted digits. My latest preprint concerns <a href="https://ppadfoot.github.io/lagarias-ternary-quotients/">integer quotients of ternary Cantor numbers</a>.</p>
+<p>I study the Hausdorff dimension of graphs and curves defined by infinite series, and arithmetic questions about restricted digits. My latest preprint answers <a href="https://ppadfoot.github.io/digit-deletion-transversality/">Question 5.9 of Glasscock, Moreira and Richter on digit deletion</a>.</p>
 </div><figure><img src="https://ppadfoot.github.io/riemann-curve-dimension/curve.svg" alt="The first 32 terms of the complex Riemann curve" width="268" height="204"><figcaption>Complex Riemann curve · 32 terms</figcaption></figure></section>
 <div class="bar" id="papers"><h2>Preprints</h2><nav aria-label="Citation options"><a href="citations.html">View citations</a><a href="papers.bib" download>Download BibTeX</a></nav></div>
 <section class="list" aria-label="Preprints">
@@ -234,6 +276,13 @@
  <p>The number of integer quotients of sums of distinct powers of three grows linearly. Their proportion oscillates by at least 1/12.</p>
  <nav aria-label="Integer quotients of ternary Cantor numbers"><a href="https://ppadfoot.github.io/lagarias-ternary-quotients/">Abstract</a><a href="https://ppadfoot.github.io/lagarias-ternary-quotients/ternary-cantor-quotients-v4.pdf">PDF</a><a href="https://github.com/ppadfoot/lagarias-ternary-quotients">GitHub</a><a href="https://ppadfoot.github.io/lagarias-ternary-quotients/CITATION.bib">BibTeX</a><a href="https://ppadfoot.github.io/lagarias-ternary-quotients/ternary-cantor-quotients-v4-sources.zip">Source and checks</a></nav>
  <p class="doi"><a href="https://doi.org/10.5281/zenodo.25409432">DOI 10.5281/zenodo.25409432</a></p></div></article>
+<article id="digit-deletion-transversality" class="number-theory">
+ <div class="art"><img src="https://ppadfoot.github.io/digit-deletion-transversality/intersection.svg" alt="Intersection dimension in base six compared with the proposed bound" width="460" height="204"></div>
+ <div class="entry"><p class="meta">06 &nbsp; / &nbsp; 19 December 2026 &nbsp; · &nbsp; v1.0.0</p>
+ <h3><a href="https://ppadfoot.github.io/digit-deletion-transversality/">Transversality for digit deletion on the pq-adic integers: counterexamples and a positive entropy theorem</a></h3>
+ <p>Both transversality formulas in Question 5.9 of Glasscock, Moreira and Richter fail in general. For coprime bases, positive entropy in both deleted digit processes suffices for both conclusions.</p>
+ <nav aria-label="Digit deletion"><a href="https://ppadfoot.github.io/digit-deletion-transversality/">Abstract</a><a href="https://ppadfoot.github.io/digit-deletion-transversality/digit-deletion-transversality.pdf">PDF</a><a href="https://github.com/ppadfoot/digit-deletion-transversality">GitHub</a><a href="https://ppadfoot.github.io/digit-deletion-transversality/CITATION.bib">BibTeX</a><a href="https://ppadfoot.github.io/digit-deletion-transversality/digit-deletion-sources.zip">Source and checks</a></nav>
+ <p class="doi"><a href="https://doi.org/10.5281/zenodo.25409979">DOI 10.5281/zenodo.25409979</a></p></div></article>
 </section>
 <section id="citations"><h2>Related research</h2>
 <p>Robert Małysz applies the prescribed-phase Weierstrass theorem in <a href="https://arxiv.org/abs/2612.03757">Proposition 6.3 of his work on fractal interpolation surfaces</a>. Peizhi Liu discusses the division into arithmetic cases and the conditional law of the past in <a href="https://arxiv.org/abs/2612.15169">his study of Weierstrass-type functions</a>.</p>
